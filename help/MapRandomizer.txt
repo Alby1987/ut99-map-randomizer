@@ -1,0 +1,15 @@
+---------------------------------------------------------------------------------------
+Map Randomizer Mutator 200                                            MapRandomizer.txt
+---------------------------------------------------------------------------------------
+
+This is just an update for the original Map Randomizer Mutator by TouchStone. Now support 4096 maps list (before was 32 maps) like 469 version of Unreal Tournament.
+Also, an admin can "mutate skipmap" to, well, skip the actual map. 
+
+For all informations, with original credits, please read the MapRandomizer100.txt
+original file!
+
+Alby87, 16th November 2025.
+
+---------------------------------------------------------------------------------------
+Map Randomizer Mutator 100                                            MapRandomizer.txt
+---------------------------------------------------------------------------------------
